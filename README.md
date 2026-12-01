@@ -10,6 +10,5 @@ Cavvy updates itself. `brew upgrade` works too.
 
 ## Pflege
 
-Gepflegt wird dieses Repo auf git.mojm.de (`cavvy/homebrew-tap`); GitHub ist ein
-Push-Spiegel, dort nichts direkt ändern. Version und Prüfsumme in `Casks/cavvy.rb`
+Version und Prüfsumme in `Casks/cavvy.rb`
 setzt beim Release `make cask` im App-Repo, aus dem notarisierten DMG in `dist/`.
